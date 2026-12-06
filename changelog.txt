@@ -91,3 +91,20 @@ SWFinder Version 6.2.0 - 13.11.2026:
 5. Advanced VIN search: Right click supports downloading all CBF/SMR-D for all ecus for specified vin.
 6. Universal Search - added caching option and slightly improved search speed.
 7. Minor UI improvements.
+
+
+SWFinder Version 6.2.1 - 06.12.2026:
+1. Added an in-app Guide on INFO with examples and shortcuts to the controls for each topic.
+2. Redesigned the Changelog with a release list, an installed version marker, and search by version, date, or note text. Matching text is highlighted. Refresh fetches updated notes, and the last successful load stays available offline. Open Changelog on INFO beside the compact Guide, Website, and Refresh buttons.
+3. When a new version is available, a blinking Update button appears next to Guide on INFO. It opens the same flow as Check for Updates > Update Application. For verified Windows releases, choose Update Now to install and restart SWFinder.
+4. Downloads can now be paused and resumed from the Downloads tab. The queue skips files that are already pending. The Downloads icon shows how many downloads are still in the queue, including paused downloads.
+5. Update Links Database and Update Database can save offline indexes to a writable temporary folder when the installation folder is read-only.
+6. Search V2 can generate a download link for a single file or send all software from a result to the Software tab through its right-click menu.
+7. Hardware Online Search shows software versions. Advanced VIN shows body style and steering side when available.
+8. Moved Universal Search to the wrench tab, next to Tools. HTML previews now show matching table rows and paragraphs with the search text highlighted. Searches also run faster.
+9. HTML Compare now detects DTS Monaco and Vediamo reports automatically. Compare produces a side-by-side report with highlighted changes, and Filter Diff produces a differences-only report.
+10. VGS2-3 lookup accepts a four-character SCN or a two- or three-character prefix. SCNs use red links, and Related SCNs highlights differing coding bytes in HEX and Decimal.
+11. SCN coding bytes shows decoded values and CBF descriptions where available. Double-click a row to see each bit's state, available bit descriptions, and Option 0 and Option 1 labels.
+12. Added DTC Search for active SWFinder subscribers. Search by ECU alone to list fault codes and descriptions, then filter by display code, hex code, or description. Double-click a result for available notes, or enter the ECU and either DTC code format to look it up directly. Use Back to codes, Alt+Left, or the mouse Back button to return to the filtered list.
+13. Added ODX-F flash metadata export for supported CFF and SMR-F files in Tools. Requires a SWFinder license.
+14. Improved reliability of online searches and offline database updates.
