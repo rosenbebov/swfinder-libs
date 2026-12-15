@@ -108,3 +108,23 @@ SWFinder Version 6.2.1 - 06.12.2026:
 12. Added DTC Search for active SWFinder subscribers. Search by ECU alone to list fault codes and descriptions, then filter by display code, hex code, or description. Double-click a result for available notes, or enter the ECU and either DTC code format to look it up directly. Use Back to codes, Alt+Left, or the mouse Back button to return to the filtered list.
 13. Added ODX-F flash metadata export for supported CFF and SMR-F files in Tools. Requires a SWFinder license.
 14. Improved reliability of online searches and offline database updates.
+
+
+SWFinder Version 6.2.2 - 15.12.2026:
+1. Redesigned SWFinder with a collapsible sidebar and a resizable Activity log. Press Ctrl+B to toggle the sidebar or F11 for full screen.
+2. Switch between light and dark themes from the top bar. SWFinder remembers your choice. Click the copy icon beside HWID to copy your hardware ID.
+3. Info now has shortcuts to hardware search, VIN search and file tools.
+4. Click XUS Online in the sidebar to switch between the online and offline software databases from any page. The Active label and highlighted outline show when the online database is in use.
+5. The Updates icon turns green when an update is available. A New Version badge marks a new SWFinder release. Open Updates to see green dots beside each available application or database update, or select Changelog to read the release notes.
+6. In Finder, Download now sits beside Search on the Hardware tab. Search V2 places Download Selected beside Search.
+7. Online Software search now accepts wildcard patterns such as 223*0100 and 223902??00 alongside exact numbers in the same search. You can download matching files while their version details load.
+8. Filter online or offline Software results by CFF, SMR-F or ALL without repeating the search. ALL shows files marked ALL. Choose None to see every file. Offline Download All uses only the visible results.
+9. In VIN Search, right-click an SA code or its description to find other vehicles with that code. Your Advanced Search filters stay intact.
+10. Enable Show Updates before exporting a VIN report to PDF to include an Updates column for all control units at the selected precision. A dash means no update is listed. Unavailable means the lookup failed. Requires an active license.
+11. Fixed the selection highlight extending beyond the Software cell in VIN results. Hover over a result to see available double-click and right-click actions.
+12. In Tools, Get Diba Lang lists languages and region codes from supported DiBA BIN, ext4, CFF and SMR-F files. You can scan several files at once.
+13. VRX/AED to HTML creates a searchable coding report. Search by ECU, variant or domain to inspect captured bytes. Where available, the report also shows field positions, decoded values and coding options.
+14. Improved coding domain matching when converting Monaco VRX files to AED. Convert AED preserves the captured bytes and reports any skipped records.
+15. Drop files onto SWFinder to access AED to HTML and Get Diba Lang. File dialogs now include shortcuts to Downloads, Documents, Desktop and your last download folder.
+16. Blue diamonds identify features that require an online license. For unlicensed HWIDs, Order License appears in the sidebar 20 seconds after startup. It lists the included features and the yearly price of 40 EUR.
+17. Enter your email and phone number, check your HWID and click Request License. Support will contact you about payment. Use Refresh License Status to check for activation without sending another request.
