@@ -128,3 +128,19 @@ SWFinder Version 6.2.2 - 15.12.2026:
 15. Drop files onto SWFinder to access AED to HTML and Get Diba Lang. File dialogs now include shortcuts to Downloads, Documents, Desktop and your last download folder.
 16. Blue diamonds identify features that require an online license. For unlicensed HWIDs, Order License appears in the sidebar 20 seconds after startup. It lists the included features and the yearly price of 40 EUR.
 17. Enter your email and phone number, check your HWID and click Request License. Support will contact you about payment. Use Refresh License Status to check for activation without sending another request.
+
+
+SWFinder Version 6.2.3 - 19.12.2026:
+1. Open VIN Requests below Support in the sidebar to track missing VINs and FINs on this computer. SWFinder checks pending requests at startup and every 5 minutes while online. Click Refresh VIN to check sooner.
+2. A green count shows how many vehicles are ready to open in VIN Search. An amber count flags wrong or incomplete numbers. Use Edit VIN to correct a number or Stop watching to remove a pending request.
+3. If you enter an incomplete VIN or FIN, VIN Search shows how many of the 17 characters you entered and keeps the entry on this computer for correction. Use Advanced Search to look up a partial VIN.
+4. In VIN results, right-click a software or update number and choose Download. SWFinder skips entries marked No SW available or 0000000000.
+5. Software and CBF/SMR Download now have their own pages in the sidebar. You can also open both from Info.
+6. CBF/SMR Download loads the latest Xentry release automatically. Double-click a file to download it. Right-click for Generate link or Show in folder. Multi-file downloads keep the original subfolders.
+7. Filter Downloads by All, Active, Downloaded or Failed. Active includes queued, transferring and paused files. Choose All to see stopped downloads too.
+8. Search V2 gives the software table more room as you widen the window. The VIN dropdown shows full VINs even when the column is narrow.
+9. In Tools, Get Diag ID reads the ECU and full diagnostic ID from CFF and SMR-F files and looks up matching variants in the background. The ID stays visible if the lookup fails. Requires an active online subscription.
+10. In VRX/AED to HTML reports, combine Filter by keyword with the ECU, variant or domain search to highlight matching fields, descriptions, values and coding strings.
+11. VRX/AED to HTML: Use Show raw values to see the original values beside decoded ones. You can collapse long coding strings, and the report layout adapts to narrow screens.
+12. Fixed cases where duplicate records prevented VRX/AED reports from decoding other fields.
+13. When several ECUs match an AED file, the report can use the ECU name at the start of the title to narrow the results.
